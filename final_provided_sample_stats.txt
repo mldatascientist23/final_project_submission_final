@@ -1,0 +1,16 @@
+--- Descriptive Statistics (Provided Sample) ---
+|               | count   | mean   | std    | min    | 25%     | 50%    | 75%     | max    |
+|:--------------|:--------|:-------|:-------|:-------|:--------|:-------|:--------|:-------|
+| square feet   | 50      | 2164.8 | 963.23 | 1193   | 1650.25 | 1834.5 | 2241.75 | 5694   |
+| listing price | 50      | 342038 | 149912 | 181300 | 244175  | 307800 | 384925  | 856600 |
+
+--- Regression Analysis Statistics (Provided Sample) ---
+Independent Variable (X): square feet
+Dependent Variable (Y): listing price
+Sample Size: 50
+
+Regression Equation: Y = 135.70X + 48268.34
+Slope (Coefficient for X): 135.7029
+Intercept (Y-intercept): 48268.3414
+Correlation Coefficient (r): 0.8719
+R-squared (Coefficient of Determination): 0.7603
